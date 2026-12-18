@@ -1,0 +1,6 @@
+numpy>=1.26,<3
+opencv-python-headless>=4.10,<5
+# Optional tools to rebuild the camera and run independent comparisons
+scipy>=1.12
+scikit-image>=0.23
+Pillow>=10
